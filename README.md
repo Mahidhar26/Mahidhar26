@@ -9,9 +9,9 @@ I'm a **product engineer for AI**. I design the screen, build the React / React 
 
 ### Recent work
 
-- **Ask Aayu** (Aayu Smart Health Tech, 2026 – now): RAG health assistant on iOS, Android and web. 98% of clinical values grounded in retrieved records, 95% tool-selection accuracy, 40% lower cost per conversation from a model router, every prompt gated by an 80-case LLM-as-judge eval.
-- **Easy Answers** (App Orchid, 2024 – 2026): enterprise Q&A agent taken from zero to production in 3 weeks on GCP. LangGraph agents, RAG and Text-to-SQL; 80% lower LLM cost from per-stage model routing across providers.
-- **Contract AI** (App Orchid, 2019 – 2024): contract review SaaS integrated with SAP Ariba; cut review and negotiation time 60%.
+- **Aayu AI**: Technical Consultant, Aayu Smart Health Tech (2026 – now)
+- **Easy Answers**: AI Developer (contract), App Orchid (2024 – 2026)
+- **Contract AI**: Senior Software Engineer, App Orchid (2019 – 2024)
 
 ### Skills
 
