@@ -2,7 +2,7 @@
 
 - Based in Toronto, ON · open work permit
 - How to reach me:
-  - website: [venkata-runku-portfolio](https://venkata-runku-portfolio.mahidharrunku26.workers.dev)
+  - website: [venkatarunku.com](https://venkatarunku.com/)
   - LinkedIn: [venkatarunku](https://www.linkedin.com/in/venkatarunku/)
 
 I'm a **product engineer for AI**. I design the screen, build the React / React Native app, and ship the agent, evals and tracing behind it.
